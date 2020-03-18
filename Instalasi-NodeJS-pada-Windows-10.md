@@ -55,4 +55,4 @@
 
 
 **# Hasil Instalasi Versi NodeJS dan NPM**
-![](![1](https://user-images.githubusercontent.com/62317240/76929996-0ad3b680-6918-11ea-8ec8-d2f823efd5c4.jpg))
+![Screenshot Hasil Instalasi NodeJS dan NPM](https://user-images.githubusercontent.com/62317240/76929996-0ad3b680-6918-11ea-8ec8-d2f823efd5c4.jpg)
