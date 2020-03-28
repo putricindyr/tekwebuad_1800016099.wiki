@@ -94,7 +94,7 @@
 
    ![16](https://user-images.githubusercontent.com/62317240/77823634-34b68580-712f-11ea-8930-9ae4b1d3422b.JPG)
 
-6. Ketikkan perintah **git commit -m "firstcommit"** seperti pada gambar berikut.
+6. Ketikkan perintah **git commit -m "first commit"** seperti pada gambar berikut.
 
    ![17](https://user-images.githubusercontent.com/62317240/77823643-4304a180-712f-11ea-854c-6b936b94a671.JPG)
 
