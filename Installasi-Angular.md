@@ -5,9 +5,9 @@
 1. Pastikan di PC anda sudah terinstall **Node.js** dan **NPM** terlebih dahulu, cara mengeceknya adalah buka **Command 
    Prompt (CMD)** lalu ketikkan **node -v** dan **npm -v**. Jika sudah _terinstall_ maka akan muncul seperti gambar 
    dibawah ini.
-
    
-
+   ![Gambar 1](https://github.com/putricindyr/tekwebuad_1800016099/issues/6#issue-589556915)
+   
 2. Setelah itu untuk menginstall angular ketikkan **npm isntall -g @angular/cli** pada CMD, pada saat proses penginstallan 
    jika muncul pertanyaan **Would you like to share anonymous usage data with the Angular...?(y/N)** maka **tekan y** lalu 
    akan muncul seperti gambar dibawah ini.
@@ -49,7 +49,32 @@
    berhasil.
 
 **Mengunggah Project ke Github**
-1. 
+
+1. Pastikan di PC telah terinstall **Git** terlebih dahulu, jika belum downloadlah Git pada laman **https://git- 
+   scm.com/**, setelah itu install Git seperti penginstallan pada umumnya.
+
+2. Bukalah folder project Angular, kemudian **klik kanan** pada cursor lalu klik **Git Bash Here** seperti gambar berikut.
+
+3. Setelah Command Line terbuka, ketikkan **git init** untuk menginisialisasi seperti gambar berikut.
+
+4. Kemudian ketikkan perintah **git add README.md** seperti gambar berikut.
+
+5. Lalu ketikkan perintah **git status** untuk memperlihatkan status file yang terdapat dalam project seperti gambar 
+   berikut.
+
+6. Ketikkan perintah **git commit -m "firstcommit"** seperti pada gambar berikut.
+
+7. Ketikkan perintah **git remote add origin https://github.com/putricindyr/tekwebuad_1800016099.git**.
+
+8. Ketikkan perintah **git push -u origin master**. Lalu akan muncul laman untuk login ke **Github** dengan memasukkan 
+   **username dan password**, kemudian klik **login**.
+
+9. Setelah login berhasil maka di Command Line akan muncul informasi seperti gambar berikut yang menunjukkan push project 
+   telah berhasil.
+
+10. Cobalah untuk mereload laman Github lalu klik pada bagian Code, jika muncul seperti gambar berikut maka pengunggahan 
+    project ke Github telah sukses.
+
 
 
    
